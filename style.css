@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+.wrapper {
+    width: 90%;
+    margin: auto;
+}
+
+/* NAVBAR */
+nav {
+    width: 100%;
+    background: #eaf5ff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 20px 0;
+}
+
+.logo {
+    float: left;
+    font-size: 24px;
+    font-weight: bold;
+    color: #1769aa;
+}
+
+.menu {
+    float: right;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    color: #222;
+    padding: 10px 15px;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #ff8c00;
+}
+
+/* SECTION */
+section {
+    width: 90%;
+    margin: auto;
+    padding: 60px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.kolom {
+    width: 50%;
+}
+
+.deskripsi {
+    color: #1769aa;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 40px;
+    color: #1769aa;
+    margin-bottom: 20px;
+}
+
+.kolom p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.gambar {
+    width: 45%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* BUTTON */
+.tbl-one,
+.tbl-two {
+    background: #1769aa;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.tbl-one:hover,
+.tbl-two:hover {
+    background: #ff8c00;
+}
+
+/* JUDUL TENGAH */
+.tengah {
+    width: 100%;
+    text-align: center;
+}
+
+/* KARTU OLAHRAGA */
+.tutor-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.kartu-tutor {
+    width: 20%;
+    text-align: center;
+}
+
+.kartu-tutor img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.kartu-tutor p {
+    color: #1769aa;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* PARTNER */
+.partner-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.kartu-partner img {
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* CONTACT */
+#contact {
+    background: #dedede;
+    padding: 40px 5%;
+}
+
+.footer {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-section {
+    width: 22%;
+}
+
+.footer-section h3 {
+    color: #1769aa;
+    margin-bottom: 15px;
+}
+
+.footer-section p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* COPYRIGHT */
+#copyright {
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 991px) {
+
+    .wrapper {
+        width: 90%;
+    }
+
+    .logo {
+        float: none;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .menu {
+        float: none;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    nav ul li a {
+        display: inline-block;
+        padding: 10px;
+    }
+
+    section {
+        display: block;
+        text-align: center;
+    }
+
+    .kolom,
+    .gambar {
+        width: 100%;
+    }
+
+    .gambar {
+        margin-top: 25px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    .kartu-tutor {
+        width: 40%;
+    }
+
+    .footer-section {
+        width: 45%;
+    }
+}
+
+/* RESPONSIVE HP */
+@media screen and (max-width: 500px) {
+
+    .kartu-tutor {
+        width: 100%;
+    }
+
+    .footer-section {
+        width: 100%;
+    }
+
+    .kartu-tutor img {
+        width: 140px;
+        height: 140px;
+    }
+
+    .partner-list {
+        gap: 15px;
+    }
+}
